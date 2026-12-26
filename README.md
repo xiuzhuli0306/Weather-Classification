@@ -22,7 +22,7 @@
 
 ## My contribution
 
-Data analysis, experimental results interpretation, performance evaluation and report writing.
+Contributed to code development, weather data processing, model experiments, experimental tuning and performance evaluation in collaboration with the team.
 
 ## Reproduce
 
