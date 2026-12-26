@@ -1,18 +1,31 @@
-# Weather Classification
+# Weather Classification | Machine Learning
 
-A collaborative machine learning project that predicts one of four weather classes from ten observed weather features.
+基于气象观测数据预测四类天气，完成数据处理、模型对比、交叉验证与集成优化。
 
-## Project overview
+## Project at a glance
 
-- Data: 9,900 labeled training samples and 3,300 unlabeled test samples.
-- Methods: feature processing, histogram-based gradient boosting, a probabilistic weather-profile model and weighted ensembles.
-- Evaluation: two stratified five-fold cross-validation runs.
-- Results: mean out-of-fold Macro-F1 of 0.916009; final displayed Kaggle leaderboard score of 0.92550 and rank 16.
+| Metric | Result |
+| --- | ---: |
+| Training samples | 9,900 |
+| Test samples | 3,300 |
+| Input features | 10 |
+| Mean out-of-fold Macro-F1 | 0.916009 |
+| Final Kaggle score | **0.92550** |
+| Leaderboard rank | 16 |
+
+## Approach
+
+1. Process weather features and inspect the input distributions.
+2. Compare histogram-based gradient boosting with a probabilistic weather-profile model.
+3. Run two stratified five-fold cross-validation experiments and combine predictions through weighted ensembles.
+4. Evaluate classification performance using Macro-F1.
 
 ## My contribution
 
-Data analysis, experimental results interpretation, performance evaluation and report writing for the weather-classification task. The source notebook includes implementation produced by the project team.
+Data analysis, experimental results interpretation, performance evaluation and report writing.
 
 ## Reproduce
 
-Open `weather_classification.ipynb` in Jupyter or Colab. Obtain the authorized dataset separately, place the train/test files and sample submission in the configured input folder, and follow the notebook instructions. Data, student records and submitted predictions are not included here.
+Open [weather_classification.ipynb](weather_classification.ipynb) in Jupyter or Colab. Obtain the authorized dataset separately, prepare the input files according to the notebook and run the cells in order.
+
+**Scope:** This is a collaborative project; the notebook contains team implementation and the metrics are team results. Datasets, student records and submitted predictions are excluded. The packaged notebook has not been rerun independently.
